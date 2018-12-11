@@ -8,4 +8,4 @@ The base object provides core functionality that can be used to easily interact 
 
 `export default class MyClass extends Wprr.BaseObject`
 
-Instructions on how to to use the base object
+[Instructions of how to use the base object](https://github.com/developedbyme/wprr/wiki/Using-the-Wprr-base-object)
