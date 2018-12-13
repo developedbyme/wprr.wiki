@@ -3,6 +3,8 @@ Wprr uses 3 core concepts in order to facilitate communication between different
 # References
 References are variables that are passed down the component hierarchy with the react context. Each variable can be overridden at any level of the hierarchy tree.
 
+[Instructions of how to use references](https://github.com/developedbyme/wprr/wiki/Using-references)
+
 # Sourced data
 In order to make components as reusable as possible, they can't put any requirements on which type of input they are using. Using sourced data as props let's you link any prop to either itself, other props, states, references or functions.
 
