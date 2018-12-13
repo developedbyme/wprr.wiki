@@ -30,4 +30,28 @@ Example:
 ```
 
 # Adjusting data
-You can adjust any prop by using the element `Wprr.Adjust`.
+You can adjust any prop by using the element `Wprr.Adjust`. It can take a single or multiple adjust functions that are executed in the order that they are added.
+
+## Custom adjust functions
+An adjust function can manipulate any prop before it's passed on to the next element. It is a function that takes 2 parameters (the object with the props, and the object that is performing the adjust).
+
+Example of function that adds a prefix to the prop id:
+
+```
+addPrefix(aData, aElement) {
+	
+	aData["id"] = "item-" + aData["id"];
+	
+	return aData;
+}
+```
+
+_Example of applying the addPrefix adjust function:_
+
+```
+<Wprr.Adjust adjust={addPrefix} id={3}>
+	<MyClass />
+</Wprr.Adjust>
+```
+
+which will be the equivalent of `<MyClass id="item-3"`
