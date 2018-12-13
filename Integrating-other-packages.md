@@ -1,5 +1,7 @@
 # Integrating react-router 
 
+This requires version ^4.4.0 that is using the new context.
+
 ## Exposing the context as a reference
 ```
 import { __RouterContext } from "react-router";
@@ -22,6 +24,12 @@ reactRouterContext.history.push("/path/to/new/page");
 ```
 
 ## Navigate command in react router
+
+`Wprr.commands.reactRouterNavigate`
+
+Sends a push to the current react router history (hash or browser).
+
+### Examples
 
 Navigate to a url:
 
