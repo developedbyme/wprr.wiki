@@ -1,6 +1,6 @@
 # Extending the Wprr.BaseObject
 
-*Example class*
+**Example class**
 ```
 import React from "react";
 import Wprr from "wprr";
@@ -38,7 +38,7 @@ We want to be able to debug and see the props set on each element all the way do
 ## Wrapper element
 Returning a special element `<wrapper>` will use element type and the specified class names. By using this element you will give the possibitlity to add additional classes and override the element type.
 
-*Example*	
+**Example**
 ```
 _renderMainElement() {
 	return <wrapper>
@@ -48,7 +48,7 @@ _renderMainElement() {
 }
 ```
 
-*Example of setting the main element type and class names*
+**Example of setting the main element type and class names**
 ```
 constructor(aProps) {
 	super(aProps);
