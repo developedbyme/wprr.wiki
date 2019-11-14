@@ -72,7 +72,7 @@ Getting a sourced prop:
 `this.getSourcedProp("propName")`
 
 Getting a sourced prop with a default value:
-`this.getSourcedPropWithDefault("propName")`
+`this.getSourcedPropWithDefault("propName", defaultValue)`
 
 ## Getting references
 
