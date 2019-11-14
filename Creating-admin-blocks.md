@@ -1,6 +1,6 @@
 # Creating admin blocks
 
-##Storing data
+## Storing data
 
 Block attributes can be stored by using the externalStorage that is injected as "wprr/wpBlockEditor/externalStorage"
 

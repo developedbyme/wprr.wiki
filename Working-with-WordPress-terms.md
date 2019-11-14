@@ -1,4 +1,4 @@
-#Working with WordPress terms
+# Working with WordPress terms
 
 ## API calls
 
