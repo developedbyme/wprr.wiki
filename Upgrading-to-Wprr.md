@@ -2,11 +2,11 @@
 
 ## Steps to upgrade
 
-_Mandatory steps_
+*Mandatory steps*
 
 * Upgrade the component
 
-_Optional steps_
+*Optional steps*
 
 * Use the safe render function
 * Use the &lt;wrapper&gt; element
@@ -115,7 +115,7 @@ export default class MyComponent extends Wprr.BaseObject {
 	
 	_renderMainElement() {
 		return <wrapper>
-			{this.props.exampleProps}
+			{this.props.exampleProp}
 		</wrapper>;
 	}
 }
@@ -133,7 +133,7 @@ export default class MyComponent extends Wprr.BaseObject {
 	
 	_renderMainElement() {
 		return <wrapper>
-			{this.getSourcedProp("exampleProps")}
+			{this.getSourcedProp("exampleProp")}
 		</wrapper>;
 	}
 }
