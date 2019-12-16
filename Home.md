@@ -1,5 +1,6 @@
 # Start here
 * [Core concepts](https://github.com/developedbyme/wprr/wiki/Core-concepts)
+* [Upgrading to Wprr](https://github.com/developedbyme/wprr/wiki/Upgrading-to-Wprr)
 
 # Importing Wprr
 
