@@ -1,6 +1,6 @@
 Sourcing data is one of the [core concepts](https://github.com/developedbyme/wprr/wiki/Core-concepts#sourced-data) of Wprr.
 
-Wprr can use SourceData objects as props in order to specify data that may or may not be avalable when the source was created. Wprr elements will resolve these sources for almost all props that they are using, but HTML element or elements from any other library.
+Wprr can use SourceData objects as props in order to specify data that may or may not be available when the source was created. Wprr elements will resolve these sources for almost all props that they are using, but HTML element or elements from any other library.
 
 ## Resolving sources on any element
 

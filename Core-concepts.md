@@ -10,6 +10,15 @@ In order to make components as reusable as possible, they can't put any requirem
 
 The value of the source is resolved when it is needed, which means that you can reference data that will be available in the future but doesn't yet exist.
 
+### Examples of when data is not yet available
+
+* When used in a markup that is a child of a Wprr.DataLoader
+* When a markup is used in a loop and data from the current iteration needs to be displayed/used
+* When a setting from higher up in the DOM needs to be referenced
+* If you don't want to force the usage of a component to only use eiterh state or prop for a value.
+
+### More information on sourcing data
+
 [Using sourced data as props](https://github.com/developedbyme/wprr/wiki/Sourcing-props-data)
 
 # Commands
