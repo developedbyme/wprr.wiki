@@ -1,4 +1,4 @@
-# Sourcing props data
+Sourcing data is one of the [core concepts](https://github.com/developedbyme/wprr/wiki/Core-concepts#sourced-data) of Wprr.
 
 Wprr can use SourceData objects as props in order to specify data that may or may not be avalable when the source was created. Wprr elements will resolve these sources for almost all props that they are using, but HTML element or elements from any other library.
 
@@ -20,5 +20,7 @@ If you need to resolve sources on another element than a Wprr component, use a [
 ```
 
 ## Exceptions where props are not sourced
+
+### Props used ahead of elmements render function
 
 Children of the `Wprr.SelectionSection` element are evaluated before rendering and therefor will not have the correct tree structure in order to resolve the sources correctly. So you can't use sources for `data-section-name` or `data-default-section`.

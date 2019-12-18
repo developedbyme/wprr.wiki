@@ -10,6 +10,8 @@ In order to make components as reusable as possible, they can't put any requirem
 
 The value of the source is resolved when it is needed, which means that you can reference data that will be available in the future but doesn't yet exist.
 
+[Using sourced data as props](https://github.com/developedbyme/wprr/wiki/Sourcing-props-data)
+
 # Commands
 A command can be compared to a callback function that is triggered at any event (eg. user interaction, loads, component lifecycle). It removes the need to create a new function for every interaction you want to implement.
 
