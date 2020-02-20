@@ -79,7 +79,7 @@ Same example mas above, but depending of which type is selected different conten
 
 ## Setting values in a WP admin block
 
-Insead of using `Wprr.ExternalStorageInjection` and `Wprr.sourceReference("externalStorage")`, you can instead user the external storage for attributes `Wprr.sourceReference("wprr/wpBlockEditor/externalStorage")`.
+Insead of using `Wprr.ExternalStorageInjection` and `Wprr.sourceReference("externalStorage")`, you can instead use the external storage for attributes `Wprr.sourceReference("wprr/wpBlockEditor/externalStorage")`.
 
 ```
 	let typeOptions = {
